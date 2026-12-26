@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-26",
+  "apps": [
+    {
+      "id": "xuper",
+      "name": "Xuper",
+      "subtitle": "Para teléfono Android",
+      "desc": "Versión móvil de Xuper para ver contenido en tu celular.",
+      "version": "v4.99.20",
+      "size": "34 MB",
+      "url": "https://github.com/DivineDoll/xuper-apks/releases/download/v1/Xuper.apk",
+      "fileName": "Xuper.apk",
+      "icon": "xuper"
+    },
+    {
+      "id": "xuper_tv",
+      "name": "Xuper TV NF",
+      "subtitle": "Para Android TV / Google TV",
+      "desc": "Edición NF para TV y TV Box, optimizada para pantallas grandes.",
+      "version": "v4.35.2",
+      "size": "52 MB",
+      "url": "https://github.com/DivineDoll/xuper-apks/releases/download/v1/Xuper_Tv_NF.apk",
+      "fileName": "Xuper_Tv_NF.apk",
+      "icon": "xuper_tv"
+    }
+  ]
+}
