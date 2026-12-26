@@ -16,10 +16,10 @@
       "id": "xuper_tv",
       "name": "Xuper TV NF",
       "subtitle": "Para Android TV / Google TV",
-      "desc": "Edición NF para TV y TV Box, optimizada para pantallas grandes.",
+      "desc": "Edición NF para TV y TV Box, sin marcas de terceros en el icono.",
       "version": "v4.35.2",
       "size": "52 MB",
-      "url": "https://github.com/DivineDoll/xuper-apks/releases/download/v1/Xuper_Tv_NF.apk",
+      "url": "https://github.com/DivineDoll/xuper-apks/releases/download/v2/Xuper_Tv_NF.apk",
       "fileName": "Xuper_Tv_NF.apk",
       "icon": "xuper_tv"
     }
